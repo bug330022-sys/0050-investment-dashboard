@@ -1,13 +1,13 @@
 {
   "project": "0050 Investment Research Dashboard",
   "status": "success",
-  "latest_date": "2026-12-07",
+  "latest_date": "2026-12-08",
   "earliest_date": "2016-01-04",
-  "updated_at": "2026-12-08 08:46:29",
+  "updated_at": "2026-12-09 06:38:10",
   "stock_count": 51,
-  "row_count": 132860,
+  "row_count": 132910,
   "source": "Yahoo Finance",
   "official_market_source": "TWSE OpenAPI",
   "update_type": "incremental",
-  "update_from": "2026-11-24"
+  "update_from": "2026-11-27"
 }
