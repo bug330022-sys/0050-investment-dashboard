@@ -3,11 +3,11 @@
   "status": "success",
   "latest_date": "2026-12-16",
   "earliest_date": "2016-01-04",
-  "updated_at": "2026-12-16 13:14:18",
+  "updated_at": "2026-12-17 04:25:59",
   "stock_count": 51,
   "row_count": 133217,
   "source": "Yahoo Finance",
   "official_market_source": "TWSE OpenAPI",
   "update_type": "incremental",
-  "update_from": "2026-12-05"
+  "update_from": "2026-12-06"
 }
